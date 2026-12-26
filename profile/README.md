@@ -15,6 +15,6 @@ from. We write Rust code that cleans up after the computation, and tools that ch
 | [**cinders**](https://github.com/cinders-rs/cinders) | Runs code that handles secrets on a locked stack, and wipes the stack, registers and crash handlers after it. Linux and Android |
 | [**residue**](https://github.com/cinders-rs/cinders/tree/main/residue) | Searches all of an Android emulator, memory, swap, logs and files, for the secrets a program had |
 
-Young, and not independently reviewed yet. Each README says what its code cannot do.
+Each README says what its code cannot do.
 
 **Found a leak?** Please [report it privately](https://github.com/cinders-rs/cinders/security/advisories/new).
